@@ -1,0 +1,82 @@
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    top: 56px;
+    background-color: white;
+    width: 130px;
+
+    padding-bottom: 525px;
+    padding-left: 1px;
+}
+.home-sidebar{
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    padding-left: 15px;
+    border-radius: 20px;
+}
+.home-sidebar:hover{
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(228, 228, 228);
+}
+.home-icon{
+    height: 24px;
+    padding-right:8px;
+}
+.shorts-sidebar{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    padding-left: 35px;
+    border-radius: 20px;
+} 
+.shorts-sidebar:hover{
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(228, 228, 228);
+}
+.you-sidebar{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    padding-left: 35px;
+    border-radius: 20px;
+}
+.you-sidebar:hover{
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(228, 228, 228);
+}
+.subscription-sidebar{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 20px;
+}
+.subscription-sidebar:hover{
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(228, 228, 228);
+}
+.subscription-icon{
+    height: 24px;
+    padding-right: 8px;
+}
+.more-sidebar{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    padding-left: 35px;
+    border-radius: 20px;
+}
+.more-sidebar:hover{
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(228, 228, 228);
+}
