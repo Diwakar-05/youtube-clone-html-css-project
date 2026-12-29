@@ -4,15 +4,35 @@
     column-gap: 16px;
     row-gap: 50px;
 }
-.thumbnail1{
+@media (max-width: 900px){
+    .whole-grid{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+.thumbnail{
     width: 100%;
+    border-radius: 15px;
 }
 .video-content{
-    
+}
+.video-thumb{
+    position: relative;
 }
 .video-grid{
     display: grid;
     grid-template-columns: 50px 1fr;
+}
+.video-timestamp{
+    position: absolute;
+    background-color: rgba(39, 38, 38, 0.5);
+    color: white;
+    bottom: 15px;
+    right: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px;
+    border-radius: 2px;
+
 }
 .channel-logo{
     width: 50px;
